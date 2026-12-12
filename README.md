@@ -8,13 +8,13 @@
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
 
-- 🔭 I’m currently working on **web req**
+- 🔭 I’m currently working on **Web Development**
 
-- 🌱 I’m currently learning **Django**
+- 🌱 I’m currently learning **Agentic AI and AI-powered applications**
 
 - 👯 I’m looking to collaborate on **OpenSource Projects**
 
-- 💬 Ask me about **vb.net,Django,c++**
+- 💬 Ask me about **JavaScript, Python, Django, DRF**
 
 - ⚡ Fun fact **I love playing onilne games**
 
